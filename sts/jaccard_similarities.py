@@ -1,7 +1,9 @@
 """Jaccard-based sentence similarities, consolidated from labs over the weeks.
 
 Each `*_similarity(s1, s2)` takes two ProcessedSentence objects (see preprocessing.py)
-and returns a float in [0, 1], or NaN when both feature sets are empty.
+and returns a float in [0, 1], or NaN when both feature sets are empty. Pass
+`s1.nostop, s2.nostop` for the stopword-free variant. All metrics are registered in
+features.py.
 
 Lab results on SMTeuroparl (Pearson r with the gold standard), for reference:
     words 0.491 | lemmas 0.499 | words+senses 0.420 | lemmas+NEs (additive) 0.488
@@ -27,18 +29,30 @@ def jaccard_similarity(set1: Set[Hashable], set2: Set[Hashable]) -> float:
     return 1 - jaccard_distance(set(set1), set(set2))
 
 
+def containment_similarity(set1: Set[Hashable], set2: Set[Hashable]) -> float:
+    """Broder's containment, made symmetric: the larger of |A & B| / |A| and |A & B| / |B|.
+
+    Unlike Jaccard it is not penalised when one sentence is much longer than the
+    other but contains all of the shorter one.
+    """
+    if not set1 or not set2:
+        return float("nan")
+    shared = len(set(set1) & set(set2))
+    return max(shared / len(set1), shared / len(set2))
+
+
 # ---------------------------------------------------------------------------
 # Feature extractors (a sentence -> set of hashable features)
 # Features are tagged tuples where different kinds are mixed, so that e.g. the word
 # "be" and the lemma "be" cannot collide by accident.
 # ---------------------------------------------------------------------------
 
-def word_set(s: ProcessedSentence, drop_stopwords: bool = False) -> Set[str]:
-    return set(s.words(drop_stopwords=drop_stopwords))
+def word_set(s: ProcessedSentence) -> Set[str]:
+    return set(s.words())
 
 
-def lemma_set(s: ProcessedSentence, drop_stopwords: bool = False) -> Set[str]:
-    return set(s.lemmas(drop_stopwords=drop_stopwords))
+def lemma_set(s: ProcessedSentence) -> Set[str]:
+    return set(s.lemmas())
 
 
 def lesk_sense_set(s: ProcessedSentence) -> Set[str]:
@@ -65,9 +79,9 @@ def ngram_set(tokens: Sequence[str], n: int) -> Set[Tuple[str, ...]]:
     return set(ngrams(tokens, n))
 
 
-def pos_lemma_set(s: ProcessedSentence, drop_stopwords: bool = False) -> Set[Tuple[str, str]]:
+def pos_lemma_set(s: ProcessedSentence) -> Set[Tuple[str, str]]:
     """(lemma, Penn tag) pairs, so "run" the noun and "run" the verb differ."""
-    return set(s.pos_tagged(drop_stopwords=drop_stopwords))
+    return set(s.pos_tagged())
 
 
 def dependency_triple_set(s: ProcessedSentence) -> Set[Tuple[str, str, str]]:
@@ -104,12 +118,12 @@ def _tagged(items: Iterable[Hashable], tag: str) -> Set[Tuple[Hashable, str]]:
 # Similarity metrics
 # ---------------------------------------------------------------------------
 
-def word_similarity(s1: ProcessedSentence, s2: ProcessedSentence, drop_stopwords: bool = False) -> float:
-    return jaccard_similarity(word_set(s1, drop_stopwords), word_set(s2, drop_stopwords))
+def word_similarity(s1: ProcessedSentence, s2: ProcessedSentence) -> float:
+    return jaccard_similarity(word_set(s1), word_set(s2))
 
 
-def lemma_similarity(s1: ProcessedSentence, s2: ProcessedSentence, drop_stopwords: bool = False) -> float:
-    return jaccard_similarity(lemma_set(s1, drop_stopwords), lemma_set(s2, drop_stopwords))
+def lemma_similarity(s1: ProcessedSentence, s2: ProcessedSentence) -> float:
+    return jaccard_similarity(lemma_set(s1), lemma_set(s2))
 
 
 def word_lemma_union_similarity(s1: ProcessedSentence, s2: ProcessedSentence) -> float:
@@ -150,44 +164,20 @@ def entity_replacement_similarity(s1: ProcessedSentence, s2: ProcessedSentence, 
 
 
 def ngram_similarity(s1: ProcessedSentence, s2: ProcessedSentence, n: int = 2,
-                     unit: str = "lemma", drop_stopwords: bool = False) -> float:
+                     unit: str = "lemma") -> float:
     """Jaccard over word or lemma n-grams (TakeLab and UKP use n = 1..4).
 
-    Word order matters, so stopwords are kept by default to preserve local context.
+    Word order matters, so the stopword-free variant loses some local context.
     """
     extract = ProcessedSentence.lemmas if unit == "lemma" else ProcessedSentence.words
-    t1 = extract(s1, drop_stopwords=drop_stopwords)
-    t2 = extract(s2, drop_stopwords=drop_stopwords)
-    return jaccard_similarity(ngram_set(t1, n), ngram_set(t2, n))
+    return jaccard_similarity(ngram_set(extract(s1), n), ngram_set(extract(s2), n))
 
 
-def pos_lemma_similarity(s1: ProcessedSentence, s2: ProcessedSentence, drop_stopwords: bool = False) -> float:
-    return jaccard_similarity(pos_lemma_set(s1, drop_stopwords), pos_lemma_set(s2, drop_stopwords))
+def pos_lemma_similarity(s1: ProcessedSentence, s2: ProcessedSentence) -> float:
+    return jaccard_similarity(pos_lemma_set(s1), pos_lemma_set(s2))
 
 
 def dependency_similarity(s1: ProcessedSentence, s2: ProcessedSentence) -> float:
     """Syntactic overlap; distinguishes "dog bites man" from "man bites dog"."""
     return jaccard_similarity(dependency_triple_set(s1), dependency_triple_set(s2))
 
-
-# Name -> function, for building a feature matrix in one loop.
-METRICS = {
-    "jaccard_word": word_similarity,
-    "jaccard_word_nostop": lambda a, b: word_similarity(a, b, drop_stopwords=True),
-    "jaccard_lemma": lemma_similarity,
-    "jaccard_lemma_nostop": lambda a, b: lemma_similarity(a, b, drop_stopwords=True),
-    "jaccard_word_lemma_union": word_lemma_union_similarity,
-    "jaccard_sense": sense_similarity,
-    "jaccard_words_senses": words_and_senses_similarity,
-    "jaccard_lemmas_plus_ne": lemmas_plus_entities_similarity,
-    "jaccard_words_senses_plus_ne": words_senses_plus_entities_similarity,
-    "jaccard_ne_only": entity_similarity,
-    "jaccard_lemma_bigram": lambda a, b: ngram_similarity(a, b, n=2),
-    "jaccard_lemma_trigram": lambda a, b: ngram_similarity(a, b, n=3),
-    "jaccard_pos_lemma": pos_lemma_similarity,
-    "jaccard_dependency": dependency_similarity,
-}
-
-
-def all_similarities(s1: ProcessedSentence, s2: ProcessedSentence) -> dict:
-    return {name: metric(s1, s2) for name, metric in METRICS.items()}

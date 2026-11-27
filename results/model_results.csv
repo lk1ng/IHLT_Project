@@ -1,0 +1,19 @@
+feature_set,model,n_features,cv10,lodo:MSRpar,lodo:MSRvid,lodo:SMTeuroparl,lodo:mean,test:MSRpar,test:MSRvid,test:SMTeuroparl,test:OnWN,test:SMTnews,test:mean,test:ALL,best_params,secs
+lexical,ridge,14,0.7828,0.5923,0.558,0.5497,0.5667,0.6006,0.8221,0.4754,0.6601,0.4962,0.6109,0.696,{'ridge__alpha': 0.1},2.7
+lexical,svr,14,0.8318,0.5368,0.0167,0.3571,0.3035,0.6225,0.8403,0.4627,0.6928,0.4879,0.6212,0.7318,"{'svr__C': 10, 'svr__epsilon': 0.3, 'svr__gamma': 'scale'}",11.4
+lexical,hgb,14,0.8354,0.5534,0.6154,0.526,0.5649,0.6162,0.8414,0.5003,0.6815,0.5283,0.6335,0.7258,"{'l2_regularization': 1.0, 'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 10}",10.7
+syntactic,ridge,4,0.6325,0.5254,0.1646,0.3867,0.3589,0.5144,0.707,0.4377,0.5424,0.3759,0.5155,0.5792,{'ridge__alpha': 0.1},0.1
+syntactic,svr,4,0.7044,0.395,0.3497,0.1615,0.3021,0.4378,0.7194,0.3957,0.6214,0.4279,0.5204,0.5806,"{'svr__C': 10, 'svr__epsilon': 0.5, 'svr__gamma': 'scale'}",8.3
+syntactic,hgb,4,0.7619,0.397,0.1329,0.4248,0.3182,0.4703,0.7475,0.4696,0.632,0.4547,0.5548,0.625,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 10}",5.8
+lexical+syntactic,ridge,18,0.7948,0.5889,0.5262,0.5524,0.5558,0.6185,0.8221,0.4364,0.6555,0.502,0.6069,0.6997,{'ridge__alpha': 0.1},0.1
+lexical+syntactic,svr,18,0.841,0.5455,0.0805,0.367,0.331,0.6205,0.8379,0.3855,0.6797,0.5443,0.6136,0.7217,"{'svr__C': 10, 'svr__epsilon': 0.1, 'svr__gamma': 'scale'}",14.8
+lexical+syntactic,hgb,18,0.8407,0.5354,0.5531,0.5226,0.537,0.6297,0.8403,0.5037,0.6886,0.5555,0.6436,0.7356,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 10}",11.1
+curated (all groups),ridge,21,0.7992,0.5265,0.5008,0.5544,0.5272,0.6046,0.8289,0.4328,0.657,0.4871,0.6021,0.7031,{'ridge__alpha': 0.1},0.1
+curated (all groups),svr,21,0.8437,0.4571,0.0482,0.3446,0.2833,0.6108,0.844,0.2808,0.6842,0.4972,0.5834,0.7193,"{'svr__C': 10, 'svr__epsilon': 0.3, 'svr__gamma': 'scale'}",16.4
+curated (all groups),hgb,21,0.8453,0.5175,0.4692,0.5147,0.5005,0.6298,0.8508,0.4998,0.6915,0.5356,0.6415,0.7446,"{'l2_regularization': 1.0, 'learning_rate': 0.1, 'max_leaf_nodes': 31, 'min_samples_leaf': 10}",9.7
+all lexical,ridge,101,0.8456,0.5738,0.5641,0.552,0.5633,0.6507,0.8502,0.4516,0.6791,0.4598,0.6183,0.7468,{'ridge__alpha': 10},0.2
+all lexical,svr,101,0.8684,0.5814,0.2367,0.376,0.398,0.6976,0.8595,0.4477,0.6715,0.4584,0.6269,0.7738,"{'svr__C': 10, 'svr__epsilon': 0.5, 'svr__gamma': 'scale'}",18.1
+all lexical,hgb,101,0.8685,0.5152,0.3929,0.5423,0.4835,0.6759,0.8605,0.556,0.6819,0.5175,0.6584,0.7602,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 7, 'min_samples_leaf': 30}",28.1
+all features,ridge,148,0.8584,0.5588,0.5618,0.567,0.5625,0.658,0.8667,0.4614,0.6922,0.5135,0.6383,0.7788,{'ridge__alpha': 10},0.3
+all features,svr,148,0.8751,0.5956,0.4562,0.3829,0.4782,0.7013,0.8554,0.4648,0.6488,0.4649,0.6271,0.7837,"{'svr__C': 10, 'svr__epsilon': 0.5, 'svr__gamma': 'scale'}",17.6
+all features,hgb,148,0.8807,0.5161,0.4471,0.5268,0.4967,0.6887,0.8731,0.5732,0.6888,0.5705,0.6789,0.7818,"{'l2_regularization': 0.0, 'learning_rate': 0.03, 'max_leaf_nodes': 31, 'min_samples_leaf': 10}",53.7

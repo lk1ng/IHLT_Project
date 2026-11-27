@@ -1,6 +1,7 @@
 *.tgz
 .venv/
-*/__pycache__///
+*/__pycache__/*
+sts/__pycache__/*
 .DS_Store
 
 

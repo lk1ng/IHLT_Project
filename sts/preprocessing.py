@@ -6,13 +6,17 @@ all metrics see the same tokens.
 
 Typical use:
     s1, s2 = preprocess_many([sentence_1, sentence_2])
-    s1.words(), s1.lemmas(drop_stopwords=True), s1.entities()
+    s1.words(), s1.lemmas(), s1.entities()
+    s1.nostop.lemmas()   # same parse, stopwords removed
+
+Stopword removal happens after parsing, never before: spaCy needs the full sentence
+to tag, lemmatise and parse correctly.
 """
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
-from typing import Iterable, List, Optional, Set, Tuple
+from dataclasses import dataclass, field
+from typing import Callable, Dict, Iterable, List, Optional, Set, Tuple
 
 import spacy
 from spacy.tokens import Doc, Span, Token
@@ -89,37 +93,64 @@ def wordnet_pos(tag: str) -> Optional[str]:
 # Processed sentence
 # ---------------------------------------------------------------------------
 
-@dataclass
+@dataclass(eq=False)
 class ProcessedSentence:
+    """A parsed sentence with cached token-level views.
+
+    The token-level views (tokens, words, lemmas, pos_tagged, pos_tags) exclude
+    stopwords when `drop_stopwords` is set. Use `s.nostop` to get that variant of a
+    sentence: it shares the spaCy parse, so it costs no extra parsing.
+
+    Doc-level views (doc, content_tokens, entities, units) are the same in both
+    variants, so metrics built only on them give identical results either way.
+    """
     raw: str
     text: str  # normalised text that was fed to spaCy
     doc: Doc
+    drop_stopwords: bool = False
+    _cache: Dict[object, object] = field(default_factory=dict, repr=False)
 
-    def tokens(self, *, alnum_only: bool = False, drop_stopwords: bool = False) -> List[Token]:
-        """Tokens with punctuation and whitespace removed, plus optional filters."""
-        out = []
-        for token in self.doc:
-            if token.is_punct or token.is_space:
-                continue
-            if alnum_only and not token.text.isalnum():
-                continue
-            if drop_stopwords and token.is_stop:
-                continue
-            out.append(token)
-        return out
+    @property
+    def nostop(self) -> 'ProcessedSentence':
+        if self.drop_stopwords:
+            return self
+        if 'nostop' not in self._cache:
+            self._cache['nostop'] = ProcessedSentence(self.raw, self.text, self.doc, drop_stopwords=True)
+        return self._cache['nostop']
 
-    def words(self, *, drop_stopwords: bool = False) -> List[str]:
+    def _cached(self, key: object, compute: Callable[[], Tuple]) -> Tuple:
+        # Views are computed once per sentence; tuples so cached values can't be mutated.
+        if key not in self._cache:
+            self._cache[key] = compute()
+        return self._cache[key]
+
+    def tokens(self, *, alnum_only: bool = False) -> Tuple[Token, ...]:
+        """Tokens without punctuation and whitespace (and stopwords, if dropped)."""
+        def compute():
+            return tuple(t for t in self.doc
+                         if not (t.is_punct or t.is_space)
+                         and not (alnum_only and not t.text.isalnum())
+                         and not (self.drop_stopwords and t.is_stop))
+        return self._cached(('tokens', alnum_only), compute)
+
+    def words(self) -> Tuple[str, ...]:
         # Lowercased alphanumeric tokens (numbers kept: they carry meaning in STS).
-        return [t.lower_ for t in self.tokens(alnum_only=True, drop_stopwords=drop_stopwords)]
+        return self._cached('words', lambda: tuple(t.lower_ for t in self.tokens(alnum_only=True)))
 
-    def lemmas(self, *, drop_stopwords: bool = False) -> List[str]:
+    def lemmas(self) -> Tuple[str, ...]:
         # Lowercasing may merge "Apple" with "apple", but also fixes sentence-initial
         # words that spaCy mistakes for proper nouns; on balance it helps.
-        return [t.lemma_.lower() for t in self.tokens(drop_stopwords=drop_stopwords) if t.lemma_]
+        return self._cached('lemmas', lambda: tuple(t.lemma_.lower() for t in self.tokens() if t.lemma_))
 
-    def pos_tagged(self, *, drop_stopwords: bool = False) -> List[Tuple[str, str]]:
+    def pos_tagged(self) -> Tuple[Tuple[str, str], ...]:
         """(lowercased lemma, Penn tag) pairs."""
-        return [(t.lemma_.lower(), t.tag_) for t in self.tokens(drop_stopwords=drop_stopwords) if t.lemma_]
+        return self._cached('pos_tagged',
+                            lambda: tuple((t.lemma_.lower(), t.tag_) for t in self.tokens() if t.lemma_))
+
+    def pos_tags(self, *, coarse: bool = False) -> Tuple[str, ...]:
+        """POS tag sequence: Penn Treebank tags, or Universal POS if coarse."""
+        return self._cached(('pos_tags', coarse),
+                            lambda: tuple(t.pos_ if coarse else t.tag_ for t in self.tokens()))
 
     def content_tokens(self) -> List[Token]:
         """Alphabetic, non-stopword tokens with a WordNet POS: the candidates for WSD."""
