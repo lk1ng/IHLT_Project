@@ -2,3 +2,9 @@ nltk
 spacy
 xgboost
 scikit-learn
+lightgbm
+numpy
+pandas
+scipy
+joblib
+threadpoolctl

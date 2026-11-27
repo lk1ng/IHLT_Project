@@ -1,6 +1,6 @@
 """Train and evaluate regressors on the precomputed features.
 
-    python -m sts.models [--sets curated all ...] [--models ridge svr hgb ...]
+    python -m sts.models [--sets "all features" ...] [--models ridge svr hgb lgbm]
 
 Reads results/features_{train,test}.csv (written by `python -m sts.evaluate`), so no
 NLP runs here. For every (feature set, model):
@@ -11,19 +11,22 @@ NLP runs here. For every (feature set, model):
 
 Choices are made on train only (1 and 2); test is reported, never used for selection.
 The CV score of the best configuration is slightly optimistic (no nested CV), which is
-fine for comparing configurations. Writes results/model_results.csv and
-results/predictions_test.csv.
+fine for comparing configurations. Writes model_results.csv and predictions_test.csv
+to results/ by default; use --out to keep a separate experiment.
 """
 from __future__ import annotations
 
 import argparse
+import json
 import time
 import warnings
 from collections import Counter
+from pathlib import Path
 from typing import Dict, List
 
 import numpy as np
 import pandas as pd
+from lightgbm import LGBMRegressor
 from scipy.stats import pearsonr
 from sklearn.base import clone
 from sklearn.ensemble import HistGradientBoostingRegressor
@@ -79,7 +82,7 @@ def feature_groups() -> pd.Series:
 def feature_sets() -> Dict[str, List[str]]:
     """The spec's experiments (lexical, syntactic, combined, + semantic), plus all features."""
     groups = feature_groups()
-    return {
+    sets = {
         'lexical': CURATED['lexical'],
         'syntactic': CURATED['syntactic'],
         'lexical+syntactic': CURATED['lexical'] + CURATED['syntactic'],
@@ -87,6 +90,20 @@ def feature_sets() -> Dict[str, List[str]]:
         'all lexical': list(groups[groups == 'lexical'].index),
         'all features': list(groups.index),
     }
+    selected_path = RESULTS_DIR / 'feature_selection' / 'selected_features.json'
+    if selected_path.exists():
+        sets['permutation selected'] = json.loads(selected_path.read_text())['features']
+    extended_path = RESULTS_DIR / 'feature_extensions' / 'selected_features.json'
+    if extended_path.exists():
+        extended = json.loads(extended_path.read_text())
+        sets['extended selected'] = extended['features']
+        sets['selected + all three'] = extended['baseline_features'] + extended['new_features']
+    predicate_path = RESULTS_DIR / 'predicate_extensions' / 'selected_features.json'
+    if predicate_path.exists():
+        predicate = json.loads(predicate_path.read_text())
+        sets['predicate selected'] = predicate['features']
+        sets['selected + all five'] = predicate['baseline_features'] + predicate['new_features']
+    return sets
 
 
 # ---------------------------------------------------------------------------
@@ -112,6 +129,15 @@ MODELS = {
         'max_leaf_nodes': [7, 15, 31],
         'min_samples_leaf': [10, 30],
         'l2_regularization': [0.0, 1.0],
+    }),
+    # Native NaN handling; tune the tree count using train CV. One thread per fit
+    # avoids nested parallelism with GridSearchCV.
+    'lgbm': (LGBMRegressor(objective='regression', random_state=0, n_jobs=1, verbosity=-1), {
+        'learning_rate': [0.03, 0.1],
+        'n_estimators': [200, 500],
+        'num_leaves': [7, 15, 31],
+        'min_child_samples': [10, 30],
+        'reg_lambda': [0.0, 1.0],
     }),
 }
 
@@ -150,10 +176,20 @@ def test_scores(y: pd.Series, pred: np.ndarray, datasets: pd.Series) -> Dict[str
 
 
 def load_features(split: str) -> pd.DataFrame:
-    return pd.read_csv(RESULTS_DIR / f'features_{split}.csv', keep_default_na=True)
+    frame = pd.read_csv(RESULTS_DIR / f'features_{split}.csv', keep_default_na=True)
+    for extension_dir in ('feature_extensions', 'predicate_extensions'):
+        extension_path = RESULTS_DIR / extension_dir / f'new_features_{split}.csv'
+        if extension_path.exists():
+            extra = pd.read_csv(extension_path, keep_default_na=True)
+            pd.testing.assert_frame_equal(frame[META_COLUMNS], extra[META_COLUMNS],
+                                          check_exact=False, rtol=0, atol=1e-12)
+            new_columns = [column for column in extra if column not in frame]
+            frame = frame.join(extra[new_columns])
+    return frame
 
 
-def run(set_names: List[str], model_names: List[str], folds: int = 10) -> pd.DataFrame:
+def run(set_names: List[str], model_names: List[str], folds: int = 10,
+        out_dir: Path = RESULTS_DIR, jobs: int = -1) -> pd.DataFrame:
     train, test = load_features('train'), load_features('test')
     sets = feature_sets()
     cv = KFold(folds, shuffle=True, random_state=0)
@@ -170,7 +206,7 @@ def run(set_names: List[str], model_names: List[str], folds: int = 10) -> pd.Dat
         for model_name in model_names:
             start = time.time()
             estimator, grid = MODELS[model_name]
-            search = GridSearchCV(estimator, grid, scoring=scorer, cv=cv, n_jobs=-1)
+            search = GridSearchCV(estimator, grid, scoring=scorer, cv=cv, n_jobs=jobs)
             search.fit(X_train, train['gs'])
 
             pred = predict(search.best_estimator_, X_test)
@@ -185,8 +221,9 @@ def run(set_names: List[str], model_names: List[str], folds: int = 10) -> pd.Dat
                   f'test ALL={row["test:ALL"]:.3f}  ({row["secs"]}s)')
 
     results = pd.DataFrame(rows)
-    results.round(4).to_csv(RESULTS_DIR / 'model_results.csv', index=False)
-    predictions.to_csv(RESULTS_DIR / 'predictions_test.csv', index=False)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    results.round(4).to_csv(out_dir / 'model_results.csv', index=False)
+    predictions.to_csv(out_dir / 'predictions_test.csv', index=False)
     return results
 
 
@@ -196,9 +233,12 @@ if __name__ == '__main__':
     parser.add_argument('--sets', nargs='+', default=all_sets, choices=all_sets, metavar='SET',
                         help=f'feature sets to run (default: all): {all_sets}')
     parser.add_argument('--models', nargs='+', default=list(MODELS), choices=list(MODELS))
+    parser.add_argument('--out', type=Path, default=RESULTS_DIR,
+                        help='output directory (input features are always read from results/)')
+    parser.add_argument('--jobs', type=int, default=-1, help='parallel grid-search workers (default: all CPUs)')
     args = parser.parse_args()
 
-    results = run(args.sets, args.models)
+    results = run(args.sets, args.models, out_dir=args.out, jobs=args.jobs)
     cols = ['feature_set', 'model', 'n_features', 'cv10', 'lodo:mean', 'test:mean', 'test:ALL']
-    print(f'\nWritten to {RESULTS_DIR}. Target on test ALL: {TARGET_ALL}')
+    print(f'\nWritten to {args.out}. Target on test ALL: {TARGET_ALL}')
     print(results[cols].round(3).to_string(index=False))

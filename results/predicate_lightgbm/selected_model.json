@@ -1,0 +1,149 @@
+{
+  "model": "lgbm",
+  "features": [
+    "jaccard_word_4gram__nostop",
+    "jaccard_lemma_4gram__nostop",
+    "tfidf_cosine_word_1gram",
+    "tfidf_cosine_word_1gram__nostop",
+    "weighted_overlap_lemma_1gram__nostop",
+    "tfidf_cosine_lemma_1gram",
+    "tfidf_cosine_lemma_1gram__nostop",
+    "gst_char_mm3",
+    "gst_char_mm3__nostop",
+    "char_2gram",
+    "char_2gram__nostop",
+    "char_5gram__nostop",
+    "lcs_char_mean",
+    "lcs_char_max__nostop",
+    "lcsubstr_char_mean",
+    "lcsubstr_char_mean__nostop",
+    "number_log_count",
+    "number_overlap",
+    "number_subset",
+    "length_mean",
+    "length_mean__nostop",
+    "length_ratio",
+    "length_ratio__nostop",
+    "jaccard_ne_only",
+    "jaccard_lemmas_plus_ne",
+    "jaccard_lemmas_plus_ne__nostop",
+    "wordnet_overlap_path",
+    "wordnet_overlap_lch",
+    "wordnet_overlap_wup",
+    "wordnet_overlap_lin",
+    "jaccard_dependency",
+    "role_verb",
+    "role_object",
+    "pos_1gram_penn_jaccard",
+    "pos_2gram_penn_jaccard",
+    "pos_2gram_penn_containment",
+    "pos_4gram_penn_containment__nostop",
+    "pos_1gram_upos_jaccard",
+    "pos_2gram_upos_jaccard",
+    "pos_4gram_upos_containment__nostop",
+    "content_coverage_min",
+    "contextual_number_overlap",
+    "semantic_alignment_idf",
+    "predicate_argument_similarity"
+  ],
+  "n_features": 44,
+  "feature_manifest": "/home/trancite/Desktop/Master/IHLT/IHLT_Project/results/predicate_extensions/selected_features.json",
+  "model_params": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 1.0,
+    "importance_type": "split",
+    "learning_rate": 0.03,
+    "max_depth": -1,
+    "min_child_samples": 10,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.0,
+    "n_estimators": 500,
+    "n_jobs": 1,
+    "num_leaves": 31,
+    "objective": "regression",
+    "random_state": 0,
+    "reg_alpha": 0.0,
+    "reg_lambda": 0.0,
+    "subsample": 1.0,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "verbosity": -1
+  },
+  "best_params": {
+    "learning_rate": 0.03,
+    "min_child_samples": 10,
+    "n_estimators": 500,
+    "num_leaves": 31,
+    "reg_lambda": 0.0
+  },
+  "cv10": 0.8874072530228286,
+  "best_candidate": 10,
+  "grid_size": 48,
+  "folds": 10,
+  "random_state": 0,
+  "fold_scores": [
+    {
+      "fold": 1,
+      "candidate": 10,
+      "pearson": 0.8851169263532354
+    },
+    {
+      "fold": 2,
+      "candidate": 10,
+      "pearson": 0.8965601361527646
+    },
+    {
+      "fold": 3,
+      "candidate": 10,
+      "pearson": 0.8923469690192466
+    },
+    {
+      "fold": 4,
+      "candidate": 10,
+      "pearson": 0.9068925144536663
+    },
+    {
+      "fold": 5,
+      "candidate": 10,
+      "pearson": 0.882441666066307
+    },
+    {
+      "fold": 6,
+      "candidate": 10,
+      "pearson": 0.8633335608975793
+    },
+    {
+      "fold": 7,
+      "candidate": 10,
+      "pearson": 0.872720085032083
+    },
+    {
+      "fold": 8,
+      "candidate": 10,
+      "pearson": 0.9081724320425999
+    },
+    {
+      "fold": 9,
+      "candidate": 10,
+      "pearson": 0.8898578701819794
+    },
+    {
+      "fold": 10,
+      "candidate": 10,
+      "pearson": 0.8766303700288254
+    }
+  ],
+  "protocol": "The earlier selected feature list is frozen; only LightGBM hyperparameters are chosen with train Pearson using KFold(10, shuffle=True, random_state=0). Alignment and coverage IDF is fitted on both training-fold sentence columns, retaining duplicates, then applied to fit and validation rows. Contextual numbers are label-independent; predicate/contradiction values use their existing caches. Original 148 features retain train-wide IDF. CV is conditional on earlier feature/ablation selection, not a nested estimate of the complete procedure. CV predictions are raw; final test predictions are clipped to [0, 5]. Parameters and features are saved before reading test; full training uses cached features computed with full-train IDF. Test is reported once and is not used to choose between HGB and LightGBM.",
+  "versions": {
+    "python": "3.13.9",
+    "lightgbm": "4.7.0",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "nltk": "3.10.4",
+    "spacy": "3.8.18",
+    "spacy_model": "core_web_sm",
+    "spacy_model_version": "3.8.0"
+  }
+}

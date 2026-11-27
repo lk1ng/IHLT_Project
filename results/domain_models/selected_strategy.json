@@ -1,0 +1,352 @@
+{
+  "features": [
+    "jaccard_word_4gram__nostop",
+    "jaccard_lemma_4gram__nostop",
+    "tfidf_cosine_word_1gram",
+    "tfidf_cosine_word_1gram__nostop",
+    "weighted_overlap_lemma_1gram__nostop",
+    "tfidf_cosine_lemma_1gram",
+    "tfidf_cosine_lemma_1gram__nostop",
+    "gst_char_mm3",
+    "gst_char_mm3__nostop",
+    "char_2gram",
+    "char_2gram__nostop",
+    "char_5gram__nostop",
+    "lcs_char_mean",
+    "lcs_char_max__nostop",
+    "lcsubstr_char_mean",
+    "lcsubstr_char_mean__nostop",
+    "number_log_count",
+    "number_overlap",
+    "number_subset",
+    "length_mean",
+    "length_mean__nostop",
+    "length_ratio",
+    "length_ratio__nostop",
+    "jaccard_ne_only",
+    "jaccard_lemmas_plus_ne",
+    "jaccard_lemmas_plus_ne__nostop",
+    "wordnet_overlap_path",
+    "wordnet_overlap_lch",
+    "wordnet_overlap_wup",
+    "wordnet_overlap_lin",
+    "jaccard_dependency",
+    "role_verb",
+    "role_object",
+    "pos_1gram_penn_jaccard",
+    "pos_2gram_penn_jaccard",
+    "pos_2gram_penn_containment",
+    "pos_4gram_penn_containment__nostop",
+    "pos_1gram_upos_jaccard",
+    "pos_2gram_upos_jaccard",
+    "pos_4gram_upos_containment__nostop",
+    "content_coverage_min",
+    "contextual_number_overlap",
+    "semantic_alignment_idf",
+    "predicate_argument_similarity"
+  ],
+  "models": {
+    "hgb": {
+      "strategy": "individual_0.75",
+      "oof_all": 0.89518384594551,
+      "best_params": {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      }
+    },
+    "lgbm": {
+      "strategy": "individual_0.5",
+      "oof_all": 0.8930655176700026,
+      "best_params": {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      }
+    }
+  },
+  "selected_model": "hgb",
+  "selected_strategy": "individual_0.75",
+  "selected_oof_all": 0.89518384594551,
+  "strategies": [
+    {
+      "name": "global",
+      "groups": [
+        [
+          "MSRpar",
+          "MSRvid",
+          "SMTeuroparl"
+        ]
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "individual_0.25",
+      "groups": [
+        [
+          "MSRpar"
+        ],
+        [
+          "MSRvid"
+        ],
+        [
+          "SMTeuroparl"
+        ]
+      ],
+      "alpha": 0.25
+    },
+    {
+      "name": "individual_0.5",
+      "groups": [
+        [
+          "MSRpar"
+        ],
+        [
+          "MSRvid"
+        ],
+        [
+          "SMTeuroparl"
+        ]
+      ],
+      "alpha": 0.5
+    },
+    {
+      "name": "individual_0.75",
+      "groups": [
+        [
+          "MSRpar"
+        ],
+        [
+          "MSRvid"
+        ],
+        [
+          "SMTeuroparl"
+        ]
+      ],
+      "alpha": 0.75
+    },
+    {
+      "name": "individual_1",
+      "groups": [
+        [
+          "MSRpar"
+        ],
+        [
+          "MSRvid"
+        ],
+        [
+          "SMTeuroparl"
+        ]
+      ],
+      "alpha": 1.0
+    },
+    {
+      "name": "grouped_0.25",
+      "groups": [
+        [
+          "MSRpar",
+          "SMTeuroparl"
+        ],
+        [
+          "MSRvid"
+        ]
+      ],
+      "alpha": 0.25
+    },
+    {
+      "name": "grouped_0.5",
+      "groups": [
+        [
+          "MSRpar",
+          "SMTeuroparl"
+        ],
+        [
+          "MSRvid"
+        ]
+      ],
+      "alpha": 0.5
+    },
+    {
+      "name": "grouped_0.75",
+      "groups": [
+        [
+          "MSRpar",
+          "SMTeuroparl"
+        ],
+        [
+          "MSRvid"
+        ]
+      ],
+      "alpha": 0.75
+    },
+    {
+      "name": "grouped_1",
+      "groups": [
+        [
+          "MSRpar",
+          "SMTeuroparl"
+        ],
+        [
+          "MSRvid"
+        ]
+      ],
+      "alpha": 1.0
+    }
+  ],
+  "test_plans": [
+    {
+      "model": "hgb",
+      "strategy": {
+        "name": "global",
+        "groups": [
+          [
+            "MSRpar",
+            "MSRvid",
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 0.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "hgb",
+      "strategy": {
+        "name": "individual_1",
+        "groups": [
+          [
+            "MSRpar"
+          ],
+          [
+            "MSRvid"
+          ],
+          [
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 1.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "hgb",
+      "strategy": {
+        "name": "grouped_1",
+        "groups": [
+          [
+            "MSRpar",
+            "SMTeuroparl"
+          ],
+          [
+            "MSRvid"
+          ]
+        ],
+        "alpha": 1.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "hgb",
+      "strategy": {
+        "name": "individual_0.75",
+        "groups": [
+          [
+            "MSRpar"
+          ],
+          [
+            "MSRvid"
+          ],
+          [
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 0.75
+      },
+      "selected_within_model": true
+    },
+    {
+      "model": "lgbm",
+      "strategy": {
+        "name": "global",
+        "groups": [
+          [
+            "MSRpar",
+            "MSRvid",
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 0.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "lgbm",
+      "strategy": {
+        "name": "individual_1",
+        "groups": [
+          [
+            "MSRpar"
+          ],
+          [
+            "MSRvid"
+          ],
+          [
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 1.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "lgbm",
+      "strategy": {
+        "name": "grouped_1",
+        "groups": [
+          [
+            "MSRpar",
+            "SMTeuroparl"
+          ],
+          [
+            "MSRvid"
+          ]
+        ],
+        "alpha": 1.0
+      },
+      "selected_within_model": false
+    },
+    {
+      "model": "lgbm",
+      "strategy": {
+        "name": "individual_0.5",
+        "groups": [
+          [
+            "MSRpar"
+          ],
+          [
+            "MSRvid"
+          ],
+          [
+            "SMTeuroparl"
+          ]
+        ],
+        "alpha": 0.5
+      },
+      "selected_within_model": true
+    }
+  ],
+  "folds": 10,
+  "seed": 0,
+  "minimum": 200,
+  "tie_tolerance": 0.0001,
+  "protocol": "Strategies and model chosen on pooled train OOF Pearson ALL. Baseline and experts share the same StratifiedKFold(dataset) splits. A/C IDF is shared across experts and fitted on all outer-fit rows, never validation. Original cached IDF uses all train. Features and model parameters were selected previously; this is conditional selection CV, not fully nested. Unknown or undersized groups use the global regressor. Raw outputs are mixed in CV; test is clipped once after mixing. All choices frozen before test."
+}

@@ -16,6 +16,9 @@ from typing import Callable, List
 import pandas as pd
 
 from . import jaccard_similarities as jac
+from .alignment import AlignmentScorer
+from .contextual_numbers import contextual_number_overlap
+from .predicate_features import local_contradiction, predicate_argument_similarity
 from . import negation
 from . import string_sim
 from . import surface
@@ -86,6 +89,7 @@ def build_metrics(word_weights: weighting.WordWeights,
     add('number_log_count', 'lexical', surface.number_log_count, stopword_option=False)
     add('number_overlap', 'lexical', surface.number_overlap, stopword_option=False)
     add('number_subset', 'lexical', surface.number_subset, stopword_option=False)
+    add('contextual_number_overlap', 'lexical', contextual_number_overlap, stopword_option=False)
     add('length_mean', 'lexical', surface.length_mean)
     add('length_abs_diff', 'lexical', surface.length_abs_diff)
     add('length_ratio', 'lexical', surface.length_ratio)
@@ -101,6 +105,9 @@ def build_metrics(word_weights: weighting.WordWeights,
     add('negation_mismatch', 'lexical', negation.negation_mismatch, stopword_option=False)
 
     # --- semantic: WordNet (content words only) and word senses ---
+    aligned = AlignmentScorer(lemma_weights)
+    add('semantic_alignment_idf', 'semantic', aligned.alignment, stopword_option=False)
+    add('content_coverage_min', 'semantic', aligned.coverage, stopword_option=False)
     for measure in ('path', 'lch', 'wup', 'lin'):
         add(f'wordnet_overlap_{measure}', 'semantic',
             lambda a, b, ms=measure: wns.wordnet_augmented_overlap(a, b, ms), stopword_option=False)
@@ -109,10 +116,12 @@ def build_metrics(word_weights: weighting.WordWeights,
     add('jaccard_words_senses', 'semantic', jac.words_and_senses_similarity, stopword_option=False)
     add('jaccard_words_senses_plus_ne', 'semantic', jac.words_senses_plus_entities_similarity,
         stopword_option=False)
+    add('local_contradiction', 'semantic', local_contradiction, stopword_option=False)
 
     # --- syntactic ---
     add('jaccard_pos_lemma', 'syntactic', jac.pos_lemma_similarity)
     add('jaccard_dependency', 'syntactic', jac.dependency_similarity, stopword_option=False)
+    add('predicate_argument_similarity', 'syntactic', predicate_argument_similarity, stopword_option=False)
     for role in ('all',) + syntactic.ROLES:
         add(f'role_{role}', 'syntactic', lambda a, b, role=role: syntactic.role_similarity(a, b, role),
             stopword_option=False)

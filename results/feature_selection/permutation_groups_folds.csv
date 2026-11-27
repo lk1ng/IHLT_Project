@@ -1,0 +1,228 @@
+features,n_features,importance_mean,importance_std,fold
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.004411001123186842,0.002948329657121242,1
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,-0.0005476909864699841,0.00039426558029898826,1
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,-0.00019689192267808854,0.00030789582782991424,1
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,3.191892830178844e-05,0.0004011391119176349,1
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.0006405039769247888,0.000144994689747327,1
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0007831794043350104,0.0013442314337016547,1
+"[""char_4gram"", ""char_5gram""]",2,-0.00010776988721883374,0.00019113606322140544,1
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0014146498134558704,0.0007665646449961478,1
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.0011171285029309308,0.0007547952192274778,1
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,-0.00011664714365005047,0.00021919297604701816,1
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,0.0004577010643529222,0.00039678350557453227,1
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.00040423823952802086,0.00019014384080898693,1
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,-0.00023638095527211966,0.0001347643374110054,1
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.0003647337127016259,0.0003666512815122143,1
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,9.183377741242004e-05,0.00013739679750315094,1
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,4.813100981497787e-05,0.000449132819574526,1
+"[""jaccard_words_senses"", ""jaccard_words_senses_plus_ne""]",2,-0.0007856301572641167,0.0005544780897136023,1
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.0008790290503900122,0.0008171958395297868,1
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,0.00010262251323853722,0.000237026044411645,1
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.001067115222699555,0.0007123930863028627,1
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,8.040499475301389e-05,0.00022557741674769896,1
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.0003814825131195132,0.00046002988982060157,1
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0021731326830534137,0.002063385547299042,2
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.0017715788884394845,0.00039975783757958386,2
+"[""lesk_soft_path"", ""jaccard_sense""]",2,4.190981990190856e-05,0.00027601538975485237,2
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.0010205142694251323,0.00034899821928677726,2
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,0.00011477568936317795,0.00010771662906952612,2
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.0002895476552972509,0.0002696550206494654,2
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,-1.0153040976934591e-05,0.0001602482092715159,2
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,4.42441092045609e-06,0.0003864732128826319,2
+"[""char_4gram"", ""char_5gram""]",2,0.002830501758746684,0.000290077841065717,2
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0011053165793194707,0.0015713865127069888,2
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,-0.00015732946005320159,0.0005775278080931393,2
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,8.21844937713978e-05,0.00010313613811997575,2
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,-0.00020996026546460378,0.00033056688049596793,2
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,-0.00010341638545487974,0.00010597055708820603,2
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.00036961346208077563,0.00016673909625882313,2
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.0005095012369927598,0.00026062339095118985,2
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,-0.0003990314436849607,0.00021839217469508395,2
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,-0.00035134086558250564,0.00029758260625371727,2
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,9.619498569133356e-05,0.000357272582996173,2
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.00017076067103052316,0.0001167958136789674,2
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.00013907729021258585,0.00015863448693765974,2
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.0014281544484052943,0.0007679913484901512,2
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,7.873866119945117e-05,0.00016212674126946734,2
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,0.0004734595810359954,0.00019698031076417457,3
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.0002219392675082199,0.00016620330249553358,3
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.00030936683390321297,0.0001646936258103038,3
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0004209785666962729,0.00028700910100755417,3
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0015511673202156296,0.0011031545530756257,3
+"[""char_4gram"", ""char_5gram""]",2,0.0001490826555816449,0.000695355967137547,3
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.001493897739347294,0.0004044009206943631,3
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.00037670775249267765,0.0001959032446369996,3
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,-9.84737864129004e-05,0.000276315153260988,3
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.00012052982912917898,0.00010574902019021825,3
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,7.953580890480705e-05,0.00011294567413238502,3
+"[""jaccard_word_4gram"", ""jaccard_lemma_4gram""]",2,0.00048347012846159385,0.00019121301715813697,3
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.0005156180570779157,0.0001571578451611688,3
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.00017352832207286894,0.0003636868536970401,3
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,5.474632867599194e-05,0.00046354631490505934,3
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-0.00013606536530690326,0.000421373224121719,3
+"[""jaccard_words_senses"", ""jaccard_words_senses_plus_ne""]",2,0.0002141363430469223,0.0002629937260893414,3
+"[""lesk_soft_path"", ""jaccard_sense""]",2,0.0011760957525075665,0.0003082763220827744,3
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.0016153276494131896,0.0006705050626677706,3
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.0030955327562712355,0.0015679276681984536,3
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.00036391033504739044,0.0006608337003588383,3
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.003751523059965467,0.000739124271945041,3
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,-0.0005710851024607111,0.0004057583782446618,3
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.0006872318138396282,0.00020585482381754494,3
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0013978754877405964,0.0007395654349579099,4
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,-7.918095744106069e-05,0.0006904643065813556,4
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,0.0004346483821640268,0.0002113207756388503,4
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.00023205787904185816,0.00028167147333522816,4
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,-0.00015514855764144908,0.0002901337501176141,4
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0010242230064193558,0.0003999358863033011,4
+"[""char_4gram"", ""char_5gram""]",2,0.0005175952235501491,0.00016116675405696218,4
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.007986817092618326,0.0011859282952475184,4
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.0008738908397308842,0.0005956227806072475,4
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,-0.00011890707605328732,6.590072433645581e-05,4
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,0.0008648564782600232,0.0002479930959334859,4
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,0.00011643441240396512,0.0004873062034806194,4
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-1.9257620821555577e-06,0.00019214399833998436,4
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,-9.22519750492734e-05,0.0001759553345414923,4
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,-2.103977307652549e-05,0.00029387922220761216,4
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.0006736484663941277,0.00018945279404512815,4
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.00012923509813502764,0.00023883637542025811,4
+"[""lesk_soft_path"", ""jaccard_sense""]",2,0.00040796369765725424,0.0004128945956623071,4
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.0010230228800923945,7.54199519548207e-05,4
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,-0.00039179486398950304,0.0006043018381494638,4
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.00027209986474401314,0.00010653294899091819,4
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,-0.0007620119881342813,0.0012197073050620364,4
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,7.973525718130148e-07,0.0001511636978104469,4
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0007513635919927708,0.0015479685246265256,5
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.0005121330909763078,0.0007506018446425788,5
+"[""lesk_soft_path"", ""jaccard_sense""]",2,0.0009360307705414073,0.0003734470763664689,5
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.004063529054871284,0.000804990769838496,5
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,-0.0008977267850232229,0.00028054655332563104,5
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,-8.367403099487358e-05,8.353031930434213e-05,5
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.00023441517356290743,0.00017678030377249557,5
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,-4.054810975606671e-05,0.00010153268591567573,5
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.00021321596961501043,0.00016904902352150714,5
+"[""char_4gram"", ""char_5gram""]",2,0.00012713719294830118,0.0005869957120255155,5
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.003235554057428547,0.0008425397553746531,5
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,-0.0004970720538150619,0.0003279231029604568,5
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.0001543894622138442,0.00012011149663909121,5
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,0.0012623349960924734,0.0003212645684890231,5
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.0007796649327679761,0.00022771857217998603,5
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.0003604463913586597,0.00022876583548477115,5
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.0005259806484125384,0.0005506404007270123,5
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,6.734799357168697e-05,5.516858579023535e-05,5
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-0.00015348655318727644,0.000247174055966496,5
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.0004683717568177093,0.002164230491538437,5
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.0004099130798586925,0.00019309060794296643,5
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,-0.0003581093490149012,0.0006663087018904792,5
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,-0.0006084477590102777,0.0010250427402135665,5
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.0010663819019266052,0.0003360551654691177,6
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0007361024079493683,0.0003714577844440592,6
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.001145183656292481,0.0006258442500845547,6
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,-8.30028211602496e-06,0.00020061434637494405,6
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.0003030191024366191,0.0003075001462742802,6
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,-0.0002682468624499279,0.00029395714166465615,6
+"[""char_4gram"", ""char_5gram""]",2,0.0003810866106007671,0.00011132157751231394,6
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.002044895347524034,0.0004240933351164177,6
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.00023200106477980765,0.0002417534180567081,6
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.0002736460337660729,0.00012082313651169263,6
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,0.00017930884118597668,0.000123228000736684,6
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,-8.584508762965459e-05,0.00010639855090289978,6
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.00020945869662998274,6.249359295487255e-05,6
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,0.0001453450861840455,0.00013643181036565924,6
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,-0.00011865742557259917,8.999360984534937e-05,6
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.000556602566275366,0.00034273161038915744,6
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.00014997297844232538,0.0002226255423405037,6
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0004024302209087338,0.00026309593073130266,6
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.00024461489834319837,5.3876888426528895e-05,6
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.0004223222431713802,0.00027040302767979303,6
+"[""lesk_soft_path"", ""jaccard_sense""]",2,0.0007139274373980431,0.00030134224480606584,6
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.00216571572937736,0.0008965988056680995,6
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,0.0014716462056431733,0.000887198864460855,6
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.0013508718149215504,0.0007817864072387909,7
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.00053591467033407,9.524240491262763e-05,7
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.001441160571405864,0.0003768504143328606,7
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0016326815953079832,0.0007433059390170695,7
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.00013955906800389162,0.00070946575674463,7
+"[""jaccard_words_senses"", ""jaccard_words_senses_plus_ne""]",2,0.0008724332410984914,0.00023175588493114927,7
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.000775025228877313,0.0006119638470577453,7
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,0.0002915608445799078,0.00020870104818040042,7
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,-0.00030949969190228186,0.00048255995520415294,7
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.00012722213644806858,0.00011962907611687077,7
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0012528153789546081,0.0003025726603902078,7
+"[""char_4gram"", ""char_5gram""]",2,0.00023848801488481896,0.0003033567687644546,7
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0012515438449016481,0.000559879514207654,7
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.0006581695500343266,0.00039559229424720245,7
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,-0.00014900467598304433,6.739754411101863e-05,7
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,-0.0001350719827893032,0.00020983137043303928,7
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.00017041059636306865,0.00018429353321162988,7
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,-0.00012598735392870263,0.0003894851034471666,7
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,-0.0006855046344551363,0.0005315579793393959,7
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.00011692112907246699,0.0002466474087923216,7
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,0.0010294900592048516,0.0005943600318711325,7
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-0.00015993572185617476,5.069776316283114e-05,7
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0004104527416930903,0.00018711804352990535,8
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.0018162411610745943,0.0007798490435220349,8
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,-0.00010585143747983139,0.000260720804588577,8
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.00013253921000835333,0.0005249680412865841,8
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.0008020870706308747,0.0005337915720275622,8
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0015534548744880583,0.00047948764474284105,8
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.00019298067309061472,0.00038104968918898236,8
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,-7.457725642399105e-05,0.000937370155566831,8
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.0027672860327745408,0.00048541845605430846,8
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.003961647490287934,0.0014606480265955458,8
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,0.000422636003429,0.00010275494459912568,8
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.0006870175234942489,0.00028667069493614416,8
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.00035249877278307193,0.000374697723314721,8
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.0007167595979071572,0.0004983039772492766,8
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-0.00030465601333398153,0.0002881485576464662,8
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,-0.000108540994499573,0.00025460997314600696,8
+"[""jaccard_words_senses"", ""jaccard_words_senses_plus_ne""]",2,0.00023135182641100815,0.0005240901494427367,8
+"[""lesk_soft_path"", ""jaccard_sense""]",2,0.000609860925140282,0.00037218517685340673,8
+"[""char_4gram"", ""char_5gram""]",2,-0.0007695560257341638,0.0008971036014738584,8
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,0.0010914754495094491,0.00042935861630333857,8
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,-0.00011116584465507007,0.000591543424425095,8
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.00023013460303533684,0.00026418827555262884,8
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.001729204146014607,0.0012318283625146703,8
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,-0.00012700249041732725,0.000560660074108528,8
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.0017364419826355836,0.0014463030390407293,9
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.002166207009821819,0.0006920788404610687,9
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,2.9791344740415227e-05,5.5418580442036324e-05,9
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.0018429583419534267,0.000527757587859034,9
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,2.396660719501398e-05,0.00032048381733141825,9
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop"", ""gst_lemma_mm2__nostop""]",4,0.0012014105408686194,0.00030889076153037015,9
+"[""char_4gram"", ""char_5gram""]",2,0.0003105731857557581,0.00014370894448713253,9
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0017457250381800239,0.001068542541601537,9
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.0013780201662647595,0.0007148388475237494,9
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.00012655856182772763,0.00012822273814144903,9
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,6.887774105623912e-05,0.0005549329565439623,9
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,8.494544660844205e-05,9.495152281441176e-05,9
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,0.00013884018804581898,7.084574450647648e-05,9
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.0002980288366223105,5.9479332465571286e-05,9
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.0006029387044171441,0.00022818574342800945,9
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,-0.00012708562714389693,0.0003757784500921615,9
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-2.787784028481788e-05,0.00013831819745505067,9
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,0.0008628288135525519,0.0006176303892478093,9
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,0.0017766070998754158,0.000540138285107882,9
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.0007077654300147174,0.0001137990728362946,9
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.000250256177584407,0.0003629997544135171,9
+"[""pos_4gram_penn_jaccard__nostop"", ""pos_4gram_penn_containment__nostop""]",2,0.00190131430374052,0.001564821454071116,10
+"[""pos_4gram_upos_jaccard__nostop"", ""pos_4gram_upos_containment__nostop""]",2,0.0010264817829579221,0.0005489265655469754,10
+"[""jaccard_lemma"", ""jaccard_lemmas_plus_ne""]",2,-0.00023893637867129504,0.0005907401527657122,10
+"[""tfidf_cosine_word_2gram_sum__nostop"", ""tfidf_cosine_word_2gram_min__nostop""]",2,0.00016026351453926057,0.0001815066429103737,10
+"[""jaccard_word_2gram__nostop"", ""weighted_overlap_word_2gram_sum__nostop"", ""weighted_overlap_word_2gram_min__nostop"", ""gst_word_mm2__nostop""]",4,0.0007245854410255825,0.0001359481782311741,10
+"[""tfidf_cosine_lemma_2gram_sum__nostop"", ""tfidf_cosine_lemma_2gram_min__nostop""]",2,0.0002264406761620208,0.0001479783352836651,10
+"[""jaccard_lemma_2gram__nostop"", ""weighted_overlap_lemma_2gram_sum__nostop"", ""weighted_overlap_lemma_2gram_min__nostop""]",3,0.0009871768346852328,0.0005283774503603126,10
+"[""char_4gram"", ""char_5gram""]",2,0.00032364030500189325,0.00044845409305618796,10
+"[""char_4gram__nostop"", ""char_5gram__nostop""]",2,0.0037627502686626403,0.0012812746052767426,10
+"[""jaccard_lemma__nostop"", ""weighted_overlap_lemma_1gram__nostop""]",2,0.002352793247323648,0.00044854268505599643,10
+"[""lcs_word_mean__nostop"", ""lcs_word_max__nostop""]",2,0.00024483055216679707,0.00035942961234980214,10
+"[""jaccard_word__nostop"", ""weighted_overlap_word_1gram__nostop"", ""gst_word_mm1__nostop""]",3,-0.0005809918339474196,0.000278530613906138,10
+"[""jaccard_word_3gram__nostop"", ""weighted_overlap_word_3gram_sum__nostop"", ""tfidf_cosine_word_3gram_sum__nostop"", ""weighted_overlap_word_3gram_min__nostop"", ""tfidf_cosine_word_3gram_min__nostop""]",5,5.115020596768716e-05,9.979548855881339e-05,10
+"[""jaccard_lemma_3gram__nostop"", ""weighted_overlap_lemma_3gram_sum__nostop"", ""tfidf_cosine_lemma_3gram_sum__nostop"", ""weighted_overlap_lemma_3gram_min__nostop"", ""tfidf_cosine_lemma_3gram_min__nostop""]",5,6.698792754795679e-05,0.00017761877717702789,10
+"[""jaccard_word_3gram"", ""weighted_overlap_word_3gram_sum"", ""weighted_overlap_word_3gram_min""]",3,0.000416081814550906,0.00024994095191034616,10
+"[""jaccard_lemma_3gram"", ""weighted_overlap_lemma_3gram_sum"", ""weighted_overlap_lemma_3gram_min""]",3,0.0004640103734154133,0.00019444821003860042,10
+"[""weighted_overlap_word_2gram_sum"", ""weighted_overlap_word_2gram_min""]",2,1.609579481645085e-05,0.00031551294325733666,10
+"[""weighted_overlap_lemma_2gram_sum"", ""weighted_overlap_lemma_2gram_min""]",2,-7.872937701629557e-05,0.00015291627195119877,10
+"[""pos_3gram_penn_jaccard__nostop"", ""pos_3gram_penn_containment__nostop""]",2,-0.0006923928252738909,0.0005177328001985866,10
+"[""pos_4gram_upos_jaccard"", ""pos_4gram_upos_containment""]",2,0.00016197456388395982,0.00010740342955082774,10
+"[""pos_4gram_penn_jaccard"", ""pos_4gram_penn_containment""]",2,0.001901981676394926,0.00022680830569435248,10
+"[""pos_3gram_penn_jaccard"", ""pos_3gram_penn_containment""]",2,0.00043818967550492973,0.00010821142919250365,10

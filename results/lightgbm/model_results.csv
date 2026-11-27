@@ -1,0 +1,2 @@
+feature_set,model,n_features,cv10,lodo:MSRpar,lodo:MSRvid,lodo:SMTeuroparl,lodo:mean,test:MSRpar,test:MSRvid,test:SMTeuroparl,test:OnWN,test:SMTnews,test:mean,test:ALL,best_params,secs
+all features,lgbm,148,0.8824,0.5095,0.4441,0.5172,0.4903,0.7002,0.8715,0.581,0.6828,0.5456,0.6762,0.7857,"{'learning_rate': 0.03, 'min_child_samples': 10, 'n_estimators': 500, 'num_leaves': 15, 'reg_lambda': 1.0}",245.6

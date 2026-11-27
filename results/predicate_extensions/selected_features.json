@@ -1,0 +1,376 @@
+{
+  "model": "hgb",
+  "model_params": {
+    "categorical_features": "from_dtype",
+    "early_stopping": true,
+    "interaction_cst": null,
+    "l2_regularization": 0.0,
+    "learning_rate": 0.03,
+    "loss": "squared_error",
+    "max_bins": 255,
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_iter": 1000,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 10,
+    "monotonic_cst": null,
+    "n_iter_no_change": 20,
+    "quantile": null,
+    "random_state": 0,
+    "scoring": "loss",
+    "tol": 1e-07,
+    "validation_fraction": 0.1,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "n_features": 44,
+  "features": [
+    "jaccard_word_4gram__nostop",
+    "jaccard_lemma_4gram__nostop",
+    "tfidf_cosine_word_1gram",
+    "tfidf_cosine_word_1gram__nostop",
+    "weighted_overlap_lemma_1gram__nostop",
+    "tfidf_cosine_lemma_1gram",
+    "tfidf_cosine_lemma_1gram__nostop",
+    "gst_char_mm3",
+    "gst_char_mm3__nostop",
+    "char_2gram",
+    "char_2gram__nostop",
+    "char_5gram__nostop",
+    "lcs_char_mean",
+    "lcs_char_max__nostop",
+    "lcsubstr_char_mean",
+    "lcsubstr_char_mean__nostop",
+    "number_log_count",
+    "number_overlap",
+    "number_subset",
+    "length_mean",
+    "length_mean__nostop",
+    "length_ratio",
+    "length_ratio__nostop",
+    "jaccard_ne_only",
+    "jaccard_lemmas_plus_ne",
+    "jaccard_lemmas_plus_ne__nostop",
+    "wordnet_overlap_path",
+    "wordnet_overlap_lch",
+    "wordnet_overlap_wup",
+    "wordnet_overlap_lin",
+    "jaccard_dependency",
+    "role_verb",
+    "role_object",
+    "pos_1gram_penn_jaccard",
+    "pos_2gram_penn_jaccard",
+    "pos_2gram_penn_containment",
+    "pos_4gram_penn_containment__nostop",
+    "pos_1gram_upos_jaccard",
+    "pos_2gram_upos_jaccard",
+    "pos_4gram_upos_containment__nostop",
+    "content_coverage_min",
+    "contextual_number_overlap",
+    "semantic_alignment_idf",
+    "predicate_argument_similarity"
+  ],
+  "selected_ablation": "+AP",
+  "baseline_features": [
+    "jaccard_word_4gram__nostop",
+    "jaccard_lemma_4gram__nostop",
+    "tfidf_cosine_word_1gram",
+    "tfidf_cosine_word_1gram__nostop",
+    "weighted_overlap_lemma_1gram__nostop",
+    "tfidf_cosine_lemma_1gram",
+    "tfidf_cosine_lemma_1gram__nostop",
+    "gst_char_mm3",
+    "gst_char_mm3__nostop",
+    "char_2gram",
+    "char_2gram__nostop",
+    "char_5gram__nostop",
+    "lcs_char_mean",
+    "lcs_char_max__nostop",
+    "lcsubstr_char_mean",
+    "lcsubstr_char_mean__nostop",
+    "number_log_count",
+    "number_overlap",
+    "number_subset",
+    "length_mean",
+    "length_mean__nostop",
+    "length_ratio",
+    "length_ratio__nostop",
+    "jaccard_ne_only",
+    "jaccard_lemmas_plus_ne",
+    "jaccard_lemmas_plus_ne__nostop",
+    "wordnet_overlap_path",
+    "wordnet_overlap_lch",
+    "wordnet_overlap_wup",
+    "wordnet_overlap_lin",
+    "jaccard_dependency",
+    "role_verb",
+    "role_object",
+    "pos_1gram_penn_jaccard",
+    "pos_2gram_penn_jaccard",
+    "pos_2gram_penn_containment",
+    "pos_4gram_penn_containment__nostop",
+    "pos_1gram_upos_jaccard",
+    "pos_2gram_upos_jaccard",
+    "pos_4gram_upos_containment__nostop",
+    "content_coverage_min",
+    "contextual_number_overlap"
+  ],
+  "new_features": [
+    "semantic_alignment_idf",
+    "predicate_argument_similarity",
+    "local_contradiction"
+  ],
+  "computed_features": [
+    "predicate_argument_similarity",
+    "local_contradiction"
+  ],
+  "candidate_additions": [
+    "semantic_alignment_idf",
+    "predicate_argument_similarity",
+    "local_contradiction"
+  ],
+  "baseline_manifest": "/home/trancite/Desktop/Master/IHLT/IHLT_Project/results/feature_extensions/selected_features.json",
+  "folds": 10,
+  "random_state": 0,
+  "tie_tolerance": 0.0001,
+  "best_cv": 0.8844776070757643,
+  "best_ablation_cv": 0.8844776070757643,
+  "baseline_cv": 0.8837311354657921,
+  "ablation_cv": 0.8844776070757643,
+  "tuning_cv": 0.8844776070757643,
+  "tuned": true,
+  "tuning_best_params": {
+    "l2_regularization": 0.0,
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 10
+  },
+  "selection_cv": 0.8844776070757643,
+  "fold_scores": [
+    {
+      "fold": 1,
+      "candidate": 4,
+      "pearson": 0.8872674467505377,
+      "n_iter": 157
+    },
+    {
+      "fold": 2,
+      "candidate": 4,
+      "pearson": 0.8947697504094355,
+      "n_iter": 369
+    },
+    {
+      "fold": 3,
+      "candidate": 4,
+      "pearson": 0.887220153018021,
+      "n_iter": 306
+    },
+    {
+      "fold": 4,
+      "candidate": 4,
+      "pearson": 0.9025282181354587,
+      "n_iter": 432
+    },
+    {
+      "fold": 5,
+      "candidate": 4,
+      "pearson": 0.8792180729591167,
+      "n_iter": 354
+    },
+    {
+      "fold": 6,
+      "candidate": 4,
+      "pearson": 0.8595585628777304,
+      "n_iter": 149
+    },
+    {
+      "fold": 7,
+      "candidate": 4,
+      "pearson": 0.8662808060712606,
+      "n_iter": 151
+    },
+    {
+      "fold": 8,
+      "candidate": 4,
+      "pearson": 0.8988073231194492,
+      "n_iter": 151
+    },
+    {
+      "fold": 9,
+      "candidate": 4,
+      "pearson": 0.8912656772323791,
+      "n_iter": 224
+    },
+    {
+      "fold": 10,
+      "candidate": 4,
+      "pearson": 0.8778600601842546,
+      "n_iter": 238
+    }
+  ],
+  "ablation_fold_scores": [
+    {
+      "fold": 1,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8872674467505377,
+      "n_iter": 157,
+      "baseline_pearson": 0.8855367561310019,
+      "difference": 0.0017306906195357907
+    },
+    {
+      "fold": 2,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8947697504094355,
+      "n_iter": 369,
+      "baseline_pearson": 0.8976396352698148,
+      "difference": -0.0028698848603793126
+    },
+    {
+      "fold": 3,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.887220153018021,
+      "n_iter": 306,
+      "baseline_pearson": 0.8917221358943361,
+      "difference": -0.0045019828763150915
+    },
+    {
+      "fold": 4,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.9025282181354587,
+      "n_iter": 432,
+      "baseline_pearson": 0.8984192941901448,
+      "difference": 0.004108923945313925
+    },
+    {
+      "fold": 5,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8792180729591167,
+      "n_iter": 354,
+      "baseline_pearson": 0.8714594037799727,
+      "difference": 0.007758669179144029
+    },
+    {
+      "fold": 6,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8595585628777304,
+      "n_iter": 149,
+      "baseline_pearson": 0.8601562279215039,
+      "difference": -0.0005976650437735653
+    },
+    {
+      "fold": 7,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8662808060712606,
+      "n_iter": 151,
+      "baseline_pearson": 0.8748922165344987,
+      "difference": -0.0086114104632381
+    },
+    {
+      "fold": 8,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8988073231194492,
+      "n_iter": 151,
+      "baseline_pearson": 0.8902722862522208,
+      "difference": 0.008535036867228452
+    },
+    {
+      "fold": 9,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8912656772323791,
+      "n_iter": 224,
+      "baseline_pearson": 0.8873247046538518,
+      "difference": 0.003940972578527324
+    },
+    {
+      "fold": 10,
+      "ablation": "+AP",
+      "n_features": 44,
+      "pearson": 0.8778600601842546,
+      "n_iter": 238,
+      "baseline_pearson": 0.8798886940305756,
+      "difference": -0.002028633846321015
+    }
+  ],
+  "tuning_fold_scores": [
+    {
+      "fold": 1,
+      "candidate": 4,
+      "pearson": 0.8872674467505377,
+      "n_iter": 157
+    },
+    {
+      "fold": 2,
+      "candidate": 4,
+      "pearson": 0.8947697504094355,
+      "n_iter": 369
+    },
+    {
+      "fold": 3,
+      "candidate": 4,
+      "pearson": 0.887220153018021,
+      "n_iter": 306
+    },
+    {
+      "fold": 4,
+      "candidate": 4,
+      "pearson": 0.9025282181354587,
+      "n_iter": 432
+    },
+    {
+      "fold": 5,
+      "candidate": 4,
+      "pearson": 0.8792180729591167,
+      "n_iter": 354
+    },
+    {
+      "fold": 6,
+      "candidate": 4,
+      "pearson": 0.8595585628777304,
+      "n_iter": 149
+    },
+    {
+      "fold": 7,
+      "candidate": 4,
+      "pearson": 0.8662808060712606,
+      "n_iter": 151
+    },
+    {
+      "fold": 8,
+      "candidate": 4,
+      "pearson": 0.8988073231194492,
+      "n_iter": 151
+    },
+    {
+      "fold": 9,
+      "candidate": 4,
+      "pearson": 0.8912656772323791,
+      "n_iter": 224
+    },
+    {
+      "fold": 10,
+      "candidate": 4,
+      "pearson": 0.8778600601842546,
+      "n_iter": 238
+    }
+  ],
+  "protocol": "Eight ablations share KFold(10, shuffle=True, random_state=0) and fixed HGB settings. Alignment/coverage features, including baseline content_coverage_min, are recomputed using IDF fitted on both sentence occurrences of each training fold; repeated sentences are retained. Validation/test never contribute to IDF. Predicate similarity, contradictions and contextual numbers require no fitted corpus statistics. Original cached features retain train-wide IDF. Optional --tune compares the existing 24-setting HGB grid on the selected feature combination using the same folds and fold-specific IDF. CV is conditional on the previously selected 42 features and prior ablation choices; feature selection and tuning are not fully nested. CV Pearson uses raw predictions, test predictions are clipped to [0, 5]. The selected list is frozen before test is read. Baseline42, selected-fixed and +APL-fixed test evaluations are predeclared diagnostics; identical column/parameter combinations run once.",
+  "versions": {
+    "python": "3.13.9",
+    "scikit-learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "nltk": "3.10.4",
+    "spacy": "3.8.18",
+    "spacy_model": "core_web_sm",
+    "spacy_model_version": "3.8.0"
+  }
+}

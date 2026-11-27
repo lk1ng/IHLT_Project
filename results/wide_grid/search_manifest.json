@@ -1,0 +1,6234 @@
+{
+  "features": [
+    "jaccard_word_4gram__nostop",
+    "jaccard_lemma_4gram__nostop",
+    "tfidf_cosine_word_1gram",
+    "tfidf_cosine_word_1gram__nostop",
+    "weighted_overlap_lemma_1gram__nostop",
+    "tfidf_cosine_lemma_1gram",
+    "tfidf_cosine_lemma_1gram__nostop",
+    "gst_char_mm3",
+    "gst_char_mm3__nostop",
+    "char_2gram",
+    "char_2gram__nostop",
+    "char_5gram__nostop",
+    "lcs_char_mean",
+    "lcs_char_max__nostop",
+    "lcsubstr_char_mean",
+    "lcsubstr_char_mean__nostop",
+    "number_log_count",
+    "number_overlap",
+    "number_subset",
+    "length_mean",
+    "length_mean__nostop",
+    "length_ratio",
+    "length_ratio__nostop",
+    "jaccard_ne_only",
+    "jaccard_lemmas_plus_ne",
+    "jaccard_lemmas_plus_ne__nostop",
+    "wordnet_overlap_path",
+    "wordnet_overlap_lch",
+    "wordnet_overlap_wup",
+    "wordnet_overlap_lin",
+    "jaccard_dependency",
+    "role_verb",
+    "role_object",
+    "pos_1gram_penn_jaccard",
+    "pos_2gram_penn_jaccard",
+    "pos_2gram_penn_containment",
+    "pos_4gram_penn_containment__nostop",
+    "pos_1gram_upos_jaccard",
+    "pos_2gram_upos_jaccard",
+    "pos_4gram_upos_containment__nostop",
+    "content_coverage_min",
+    "contextual_number_overlap",
+    "semantic_alignment_idf",
+    "predicate_argument_similarity"
+  ],
+  "candidates": {
+    "ridge": [
+      {
+        "ridge__alpha": 0.0001
+      },
+      {
+        "ridge__alpha": 0.001
+      },
+      {
+        "ridge__alpha": 0.01
+      },
+      {
+        "ridge__alpha": 0.1
+      },
+      {
+        "ridge__alpha": 0.3
+      },
+      {
+        "ridge__alpha": 1.0
+      },
+      {
+        "ridge__alpha": 3.0
+      },
+      {
+        "ridge__alpha": 10.0
+      },
+      {
+        "ridge__alpha": 30.0
+      },
+      {
+        "ridge__alpha": 100.0
+      },
+      {
+        "ridge__alpha": 1000.0
+      },
+      {
+        "ridge__alpha": 10000.0
+      },
+      {
+        "ridge__alpha": 100000.0
+      }
+    ],
+    "svr": [
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 0.1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 10,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 100,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.05,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.1,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.3,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.5,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 0.7,
+        "svr__gamma": 0.1
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": "scale"
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.001
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.003
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.01
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.03
+      },
+      {
+        "svr__C": 1000,
+        "svr__epsilon": 1.0,
+        "svr__gamma": 0.1
+      }
+    ],
+    "hgb": [
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 7,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 5
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.01,
+        "max_features": 1.0,
+        "max_iter": 2000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 0.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 1.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.03,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.6,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 10.0,
+        "learning_rate": 0.1,
+        "max_features": 0.8,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.03,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 15,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 31,
+        "min_samples_leaf": 30
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 10
+      },
+      {
+        "l2_regularization": 100.0,
+        "learning_rate": 0.1,
+        "max_features": 1.0,
+        "max_iter": 1000,
+        "max_leaf_nodes": 63,
+        "min_samples_leaf": 30
+      }
+    ],
+    "lgbm": [
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 200,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 7,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.1,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 10,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.01,
+        "min_child_samples": 30,
+        "n_estimators": 2000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 5,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 50,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 10.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 100.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.7,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 0.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 0.9,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 63,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0,
+        "subsample": 0.8,
+        "subsample_freq": 1
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 10,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 500,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 15,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 0.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      },
+      {
+        "colsample_bytree": 1.0,
+        "learning_rate": 0.03,
+        "min_child_samples": 30,
+        "n_estimators": 1000,
+        "num_leaves": 31,
+        "reg_alpha": 1.0,
+        "reg_lambda": 1.0,
+        "subsample": 1.0,
+        "subsample_freq": 0
+      }
+    ]
+  },
+  "folds": 10,
+  "seed": 0,
+  "train_hash": "c0ef336f7dc3e1f987e5c3ef8d3c81e4e73f97333dd9d762f2d43a9c84606fc4",
+  "versions": {
+    "python": "3.13.9",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "spacy": "3.8.18",
+    "nltk": "3.10.4",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "en-core-web-sm": "3.8.0"
+  },
+  "source_hashes": {
+    "grid_search.py": "09ce9dfb25276a3ed539c74f79304b033e47bb743f3bbd2de935f6bd6510a82d",
+    "search_grids.py": "8633584b804c9068b9698c54868458dd3670b00ef6e355d5ebb04c698e547e34",
+    "models.py": "3311c4cca6c4b98da8dfbb6d53be47e87bb6ac6da52548adbf6ecb96bfa3d75d",
+    "preprocessing.py": "85b5185f68e7697380b7ff40cc4bb6f80e145c12ac28fe2838c3b7c9df757a25",
+    "weighting.py": "e23198e4dd8310ac1b3a57d8e25000aed52ead17006c356d32775a51b1fc25cf",
+    "alignment.py": "a49cfb5c9ca438633f3ab45b7a312c046c5ca90fdf24b0404fa0a4aa1a434d1d",
+    "wordnet_similarities.py": "c2ed59855c1dd91393eac08281d80a61f04d38e55c1bb9906da6e9a196713d8d",
+    "contextual_numbers.py": "c230a3560b81df2e360a2cfd2b8a30f9917f7025ee2c874c79b9560410c391f7",
+    "feature_experiments.py": "1a17cf4daff99e18b46b698799f00dd894358425b0c851d3b807a689ad879468"
+  },
+  "estimators": {
+    "ridge": "Pipeline(steps=[('simpleimputer',\n                 SimpleImputer(fill_value=0, strategy='constant')),\n                ('standardscaler', StandardScaler()), ('ridge', Ridge())])",
+    "svr": "Pipeline(steps=[('simpleimputer',\n                 SimpleImputer(fill_value=0, strategy='constant')),\n                ('standardscaler', StandardScaler()), ('svr', SVR())])",
+    "hgb": "HistGradientBoostingRegressor(early_stopping=True, max_iter=1000,\n                              n_iter_no_change=20, random_state=0)",
+    "lgbm": "LGBMRegressor(n_jobs=1, objective='regression', random_state=0, verbosity=-1)"
+  }
+}

@@ -1,0 +1,2 @@
+feature_set,model,n_features,cv10,test:MSRpar,test:MSRvid,test:SMTeuroparl,test:OnWN,test:SMTnews,test:mean,test:ALL,best_params,secs
+predicate selected,lgbm,44,0.8874072530228286,0.6919624096320649,0.868027268788838,0.5570478609872055,0.6767469170802924,0.5708550712633687,0.6729279055503538,0.7956611968637572,"{'learning_rate': 0.03, 'min_child_samples': 10, 'n_estimators': 500, 'num_leaves': 31, 'reg_lambda': 0.0}",93.0
