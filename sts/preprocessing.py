@@ -119,7 +119,7 @@ class ProcessedSentence:
         return self._cache['nostop']
 
     def _cached(self, key: object, compute: Callable[[], Tuple]) -> Tuple:
-        # Views are computed once per sentence; tuples so cached values can't be mutated.
+        # Views are computed once per sentence; tuples so  cached values can't be mutated.
         if key not in self._cache:
             self._cache[key] = compute()
         return self._cache[key]
